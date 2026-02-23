@@ -5,7 +5,7 @@ import MagneticButton from "./MagneticButton";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-svh flex flex-col justify-center px-8 md:px-16 lg:px-20 pb-24 overflow-hidden">
+    <section className="relative min-h-screen flex flex-col justify-center px-8 md:px-16 lg:px-20 pb-24 overflow-hidden">
       <div
         className="pointer-events-none fixed inset-0 z-50 opacity-[0.025]"
         style={{
